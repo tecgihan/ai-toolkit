@@ -1,3 +1,5 @@
+**日本語** | [English](README.en.md) | [Français](README.fr.md)
+
 # TecGihan AI Toolkit
 
 株式会社テック技販の製品 (Windows のアプリ) を、AI のアプリ (Claude デスクトップ・ChatGPT のデスクトップアプリ・Claude Code・Codex) から
@@ -7,7 +9,15 @@
 
 ## 入れ方
 
-1. [Releases](https://github.com/tecgihan/ai-toolkit/releases) から `TecGihanAIToolkit-<版>.msi` を落とします。
+1. [Releases](https://github.com/tecgihan/ai-toolkit/releases) から、使う言語のインストーラを落とします。
+
+   | 言語 | ファイル |
+   |---|---|
+   | 日本語 | `TecGihanAIToolkit-<版>.msi` |
+   | English (英語) | `TecGihanAIToolkit-<版>-en.msi` |
+   | Français (フランス語) | `TecGihanAIToolkit-<版>-fr.msi` |
+
+   言語によって、インストーラの画面・取扱説明・使用許諾条件・ツールの表示の言語が変わります。入れるのはどれか 1 つです。
 2. 落としたファイルが本物かを、Release に載せた SHA-256 と比べて確かめます (PowerShell):
 
    ```powershell
@@ -49,5 +59,5 @@ Toolkit と当社製品の通信は PC の中で行われ、Toolkit が当社へ
 
 ## 使用許諾条件・第三者のソフトウェア
 
-- [使用許諾条件](利用条件.txt)
+- [使用許諾条件](利用条件.txt) (訳: [English](Terms.txt)・[Français](Conditions.txt)。訳と原文が異なるときは日本語の原文が優先します)
 - [第三者のソフトウェアの表示](THIRD-PARTY-NOTICES.txt) (インストール先の `licenses` フォルダにも入っています)
