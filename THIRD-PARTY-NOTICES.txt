@@ -1,0 +1,53 @@
+TecGihan AI Toolkit — 第三者のソフトウェアの表示 (Third-party notices)
+===========================================================================
+
+TecGihan AI Toolkit (tgai.exe・tgai-mcp.exe) は、次の第三者のソフトウェアを含みます。
+それぞれのライセンスの条件に従って配布しています。ライセンスの全文は、同じフォルダの licenses\ にあります。
+
+This software includes the following third-party components, distributed under their licenses.
+The full license texts are in the licenses\ folder next to this file.
+
+---------------------------------------------------------------------------
+1. Model Context Protocol C# SDK
+---------------------------------------------------------------------------
+  パッケージ: ModelContextProtocol 2.4.0、ModelContextProtocol.Core 2.4.0 (tgai-mcp.exe が使う)
+  著作者: ModelContextProtocol
+  入手先: https://csharp.sdk.modelcontextprotocol.io/
+  ライセンス: Apache License, Version 2.0 — licenses\Apache-2.0.txt
+  (パッケージに NOTICE ファイルは含まれていない。改変していない)
+
+---------------------------------------------------------------------------
+2. .NET ライブラリ (Microsoft.Extensions)
+---------------------------------------------------------------------------
+  パッケージ (tgai-mcp.exe が使う):
+    Microsoft.Extensions.AI.Abstractions 10.11.0
+    Microsoft.Extensions.Caching.Abstractions 10.0.14
+    Microsoft.Extensions.Configuration.Abstractions 10.0.14
+    Microsoft.Extensions.DependencyInjection.Abstractions 10.0.14
+    Microsoft.Extensions.Diagnostics.Abstractions 10.0.14
+    Microsoft.Extensions.FileProviders.Abstractions 10.0.14
+    Microsoft.Extensions.Hosting.Abstractions 10.0.14
+    Microsoft.Extensions.Logging.Abstractions 10.0.14
+    Microsoft.Extensions.Options 10.0.14
+    Microsoft.Extensions.Primitives 10.0.14
+  著作者: Microsoft / .NET Foundation and Contributors
+  入手先: https://dot.net/
+  ライセンス: MIT — licenses\dotnet-LICENSE.txt
+  第三者の表示: licenses\dotnet-THIRD-PARTY-NOTICES.txt
+
+---------------------------------------------------------------------------
+3. .NET ランタイム
+---------------------------------------------------------------------------
+  tgai.exe・tgai-mcp.exe は、.NET ランタイム (Microsoft.NETCore.App) を exe の中に含む (self-contained)。
+  版は licenses\dotnet-runtime-version.txt に書く (発行のときに書く)。
+  著作者: Microsoft / .NET Foundation and Contributors
+  ライセンス: MIT — licenses\dotnet-LICENSE.txt
+  第三者の表示: licenses\dotnet-THIRD-PARTY-NOTICES.txt
+
+---------------------------------------------------------------------------
+この表示の作り方 (開発者向け)
+---------------------------------------------------------------------------
+  - パッケージの一覧とライセンスは、発行する版で dotnet list package --include-transitive と NuGet のキャッシュの
+    nuspec から確かめる。パッケージを足した・版を変えたら、この表示を直す (tools\publish.ps1 は一覧の食い違いで止まる)。
+  - licenses\dotnet-*.txt は tools\publish.ps1 が .NET のランタイムのパッケージから写す。Apache-2.0.txt は
+    https://www.apache.org/licenses/LICENSE-2.0.txt の写し。
