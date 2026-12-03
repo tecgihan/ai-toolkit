@@ -1,0 +1,61 @@
+Conditions de licence de TecGihan AI Toolkit
+
+Ceci est une traduction française de l'original japonais. En cas de divergence entre cette traduction et l'original japonais, l'original japonais prévaut (article 13). L'original japonais est installé sous le nom Terms-ja.txt.
+
+Tec Gihan Co., Ltd. (« nous ») vous concède une licence sur TecGihan AI Toolkit (le « Logiciel ») aux conditions suivantes. En installant ou en utilisant le Logiciel, vous acceptez ces conditions.
+
+Article 1 (Définitions)
+1. Le « Logiciel » désigne les programmes de TecGihan AI Toolkit que nous fournissons (tgai.exe et tgai-mcp.exe), le manuel et les autres documents qui les accompagnent, ainsi que leurs mises à jour.
+2. « Nos Produits » désigne les logiciels et équipements que nous vendons ou fournissons et qui peuvent être commandés au moyen du Logiciel.
+3. « Services d'IA » désigne les services d'IA générative fournis par des tiers et leurs applications (tels que Claude, ChatGPT et Codex).
+
+Article 2 (Licence)
+1. Nous vous concédons, en tant qu'utilisateur légitime de Nos Produits, le droit non exclusif, non cessible et gratuit d'installer le Logiciel sur des PC placés sous votre contrôle et de l'utiliser, uniquement dans le but de commander Nos Produits. Le nombre de PC n'est pas limité.
+2. Le droit d'auteur et les autres droits de propriété intellectuelle sur le Logiciel nous appartiennent ou appartiennent à leurs titulaires légitimes.
+
+Article 3 (Interdictions)
+Vous ne devez pas faire ce qui suit, sauf dans la mesure permise par la loi ou par les licences des logiciels tiers mentionnés à l'article 8 :
+(1) redistribuer, vendre, prêter ou mettre le Logiciel à la disposition du public (indiquer notre page de distribution n'est pas une redistribution) ;
+(2) modifier, décompiler, désassembler ou de toute autre manière procéder à l'ingénierie inverse du Logiciel ;
+(3) désactiver ou contourner les dispositifs de sécurité de Nos Produits et des équipements (arrêts d'urgence, verrouillages, limites, etc.), ou les utiliser dans cet état ;
+(4) utiliser le Logiciel à des fins contraires à la loi, à l'ordre public ou aux bonnes mœurs.
+
+Article 4 (Informations envoyées aux Services d'IA)
+1. Le Logiciel communique avec Nos Produits à l'intérieur de votre PC. Le Logiciel ne nous envoie aucune information.
+2. Toutefois, les Services d'IA que vous utilisez avec le Logiciel peuvent envoyer aux serveurs de leurs fournisseurs des informations obtenues au moyen du Logiciel, telles que l'état de Nos Produits, les valeurs mesurées, les journaux, ainsi que le nom et l'emplacement des fichiers. Ces informations sont traitées selon les conditions d'utilisation et les politiques de confidentialité de ces fournisseurs.
+3. Il vous appartient de décider, selon les règles de votre organisation, si vous pouvez utiliser des Services d'IA et quelles informations vous pouvez leur envoyer. Votre utilisation des Services d'IA repose sur votre contrat avec leurs fournisseurs, auquel nous ne sommes pas partie.
+
+Article 5 (Commande par l'IA et sécurité)
+1. Vous êtes responsable de toute commande de Nos Produits effectuée par des Services d'IA. Les Services d'IA peuvent effectuer des opérations erronées ou fournir des informations erronées.
+2. Les opérations de Nos Produits qui mettent en mouvement un équipement ou présentent un autre danger ne sont exécutées que lorsque vous les approuvez sur l'écran de Nos Produits. Avant d'approuver, vérifiez l'opération, l'équipement visé, les valeurs et la sécurité des alentours.
+3. Le Logiciel ne contourne pas les dispositifs de sécurité de Nos Produits et des équipements.
+
+Article 6 (Exclusion de garantie)
+Le Logiciel est fourni gratuitement et « en l'état ». Nous ne donnons aucune garantie, notamment que le Logiciel est exempt d'erreurs, qu'il convient à un usage particulier ou qu'il fonctionne toujours avec les Services d'IA.
+
+Article 7 (Limitation de responsabilité)
+Nous ne sommes pas responsables des dommages subis par vous ou par un tiers en relation avec l'utilisation ou l'impossibilité d'utiliser le Logiciel, l'envoi d'informations aux Services d'IA ou les opérations effectuées par des Services d'IA. Toutefois, cette limitation ne s'applique pas aux dommages causés par notre faute intentionnelle ou notre faute lourde.
+
+Article 8 (Logiciels tiers)
+Le Logiciel comprend des logiciels tiers (tels que l'environnement d'exécution .NET et le SDK C# de Model Context Protocol). Leurs propres conditions de licence s'appliquent à ces logiciels et, pour ces parties, prévalent sur les présentes conditions. Les mentions de licence et de droit d'auteur se trouvent dans THIRD-PARTY-NOTICES.txt et dans le dossier licenses du dossier d'installation.
+
+Article 9 (Mises à jour et assistance)
+1. Le Logiciel ne vérifie pas les mises à jour et ne se met pas à jour automatiquement. Les nouvelles versions du Logiciel sont fournies sur notre page de distribution sur GitHub. Nous fournissons le programme d'installation du Logiciel ; nous n'en fournissons pas le code source.
+2. Nous ne garantissons ni les mises à jour, ni l'assistance, ni la poursuite de la fourniture du Logiciel.
+
+Article 10 (Résiliation)
+1. Si vous enfreignez les présentes conditions, nous pouvons résilier votre licence en vous en informant.
+2. Lorsque votre licence est résiliée, désinstallez le Logiciel.
+3. Les articles 4 à 8, l'article 12 et l'article 13 restent en vigueur après la résiliation.
+
+Article 11 (Modification des conditions)
+Nous pouvons modifier les présentes conditions. Les conditions modifiées s'appliquent à partir de la version du Logiciel qui les inclut.
+
+Article 12 (Droit applicable et juridiction)
+Les présentes conditions sont régies par le droit japonais. Le tribunal de district compétent pour le lieu de notre siège social a compétence exclusive en première instance pour tout litige relatif aux présentes conditions ou au Logiciel.
+
+Article 13 (Langue)
+Les présentes conditions ont été rédigées en japonais. Cette traduction française est fournie pour votre commodité. En cas de divergence entre cette traduction et l'original japonais, l'original japonais prévaut.
+
+Établi le 26 novembre 2026 (applicable à partir de TecGihan AI Toolkit 0.2.0.0)
+Tec Gihan Co., Ltd.
