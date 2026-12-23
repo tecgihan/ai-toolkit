@@ -41,6 +41,7 @@ The source code is not published.
 | SeatTracer V3 | 3.3.0.0 or later | Passed the Toolkit 0.2.0.0 conformance test (2026-11, simulation mode). Calibration, recording and external trigger were also checked with real measurement units |
 | ST Data Correction Application | 1.5.0.0 or later | Passed the Toolkit 0.2.0.0 conformance test (2026-12, including a conversion job and its cancellation) |
 | HapLog (Wearable Contact Sensor System) | 1.1.3 or later | Passed the Toolkit 0.2.1.0 conformance test (2026-12, two instances in simulation mode; no nonconformity with real amplifiers and calibrators either). Zero adjustment, recording and calibration were also checked with real devices |
+| Integrated Measurement System | 1.12.0.0 or later | Passed the Toolkit 0.2.1.0 conformance test (2026-12, two instances in simulation mode, including a recording job and its cancellation) |
 
 We update this list on this page when more products are supported. Products in the list can be used without upgrading
 the Toolkit.

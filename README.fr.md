@@ -45,6 +45,7 @@ Ce dépôt sert uniquement à la distribution. Les programmes d'installation se 
 | SeatTracer V3 | 3.3.0.0 ou ultérieure | Test de conformité du Toolkit 0.2.0.0 réussi (2026-11, mode simulation). L'étalonnage, l'enregistrement et le déclenchement externe ont aussi été vérifiés avec de vraies unités de mesure |
 | Application de correction des données ST | 1.5.0.0 ou ultérieure | Test de conformité du Toolkit 0.2.0.0 réussi (2026-12, y compris une tâche de conversion et son annulation) |
 | HapLog (Wearable Contact Sensor System) | 1.1.3 ou ultérieure | Test de conformité du Toolkit 0.2.1.0 réussi (2026-12, deux instances en mode simulation ; aucune non-conformité non plus avec de vrais amplificateurs et calibrateurs). Le réglage du zéro, l'enregistrement et l'étalonnage ont aussi été vérifiés avec de vrais appareils |
+| Système de mesure intégré (Integrated Measurement System) | 1.12.0.0 ou ultérieure | Test de conformité du Toolkit 0.2.1.0 réussi (2026-12, deux instances en mode simulation, y compris une tâche d'enregistrement et son annulation) |
 
 Nous mettons à jour cette liste sur cette page lorsque d'autres produits sont pris en charge. Les produits de la liste
 s'utilisent sans mettre à jour le Toolkit.
